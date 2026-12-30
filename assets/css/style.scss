@@ -651,6 +651,53 @@ body {
     font-size: 14px;
 }
 
+/* Running log - year in review */
+.year-review {
+    max-width: 1000px;
+    margin: 0 auto var(--spacing-lg);
+}
+
+.year-review-title {
+    font-family: var(--font-family-primary);
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-text-secondary);
+    text-align: center;
+    margin-bottom: var(--spacing-md);
+}
+
+.year-review-title.month-by-month {
+    max-width: 1000px;
+    margin: var(--spacing-lg) auto var(--spacing-md);
+}
+
+.year-card {
+    overflow: hidden;
+    background: var(--color-background);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: var(--border-radius);
+    box-shadow: 0 8px 36px rgba(0, 0, 0, 0.08);
+}
+
+.year-card .run-body h3 {
+    font-family: var(--font-family-primary);
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.year-stats {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width: 600px) {
+    .year-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 /* Running log - one card per month */
 .run-grid {
     display: grid;

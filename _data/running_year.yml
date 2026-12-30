@@ -1,0 +1,16 @@
+# Year-in-review films for /running/ — newest first.
+# To add a year: upload assets/videos/running/YYYY-year.mp4 and its poster, then add an entry at the top.
+- year: 2026
+  tagline: Nine hundred
+  video: /assets/videos/running/2026-year.mp4
+  poster: /assets/images/running/2026-year-poster.webp
+  stats:
+    - value: 902.0 km
+      label: in motion
+    - value: 313
+      label: sessions
+    - value: 137h 23m
+      label: moving
+    - value: 21.31 km
+      label: longest run
+  note: "The year the distance stopped being the hard part. 902 kilometres on foot across 313 sessions — 856 of them running, the rest still moving. A first half marathon on 18 October in 3:02:13, after a 2025 whose longest run of the entire year was 10.1 km. September was the biggest month ever recorded at 116.6 km. And on the evening of 30 December, with a day to spare, the year's total crossed 900."

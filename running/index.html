@@ -8,6 +8,34 @@ image: /assets/images/running/share.jpg
     <h1 class="section-title">Running log</h1>
     <p class="section-intro">A 30-second look back at each month of running. Consistency compounds.</p>
 
+    {%- if site.data.running_year %}
+    <div class="year-review">
+        <h2 class="year-review-title">Year in review</h2>
+        {%- for y in site.data.running_year %}
+        <article class="year-card">
+            <video class="run-video" controls muted loop playsinline preload="metadata"
+                   poster="{{ y.poster | relative_url }}" width="1280" height="720"
+                   aria-label="{{ y.year }} year in review video">
+                <source src="{{ y.video | relative_url }}" type="video/mp4">
+            </video>
+            <div class="run-body">
+                <h3>{{ y.year }}{% if y.tagline %} <span class="run-tagline">{{ y.tagline }}</span>{% endif %}</h3>
+                <dl class="run-stats year-stats">
+                    {%- for s in y.stats %}
+                    <div><dt>{{ s.label }}</dt><dd>{{ s.value }}</dd></div>
+                    {%- endfor %}
+                </dl>
+                {%- if y.note %}
+                <p>{{ y.note }}</p>
+                {%- endif %}
+            </div>
+        </article>
+        {%- endfor %}
+    </div>
+
+    <h2 class="year-review-title month-by-month">Month by month</h2>
+    {%- endif %}
+
     <div class="run-grid">
         {%- for m in site.data.running %}
         <article class="run-card">
