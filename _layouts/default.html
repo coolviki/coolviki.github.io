@@ -13,6 +13,7 @@
     <title>{% if page.url == "/" %}{{ page.title | default: site.title }}{% else %}{{ page.title }} – {{ site.author }}{% endif %}</title>
     {% seo title=false %}
     {% feed_meta %}
+    {% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% endif %}
     {% if page.url == "/" %}
     <script type="application/ld+json">
     {
@@ -29,7 +30,7 @@
         ],
         "address": { "@type": "PostalAddress", "addressRegion": "Delhi NCR", "addressCountry": "IN" },
         "award": ["BlackRock Innovator Award (2019)"],
-        "knowsAbout": ["Wealth Management Technology", "Aladdin", "Cloud Strategy", "AI Adoption", "Snowflake", "Software Architecture"],
+        "knowsAbout": ["Wealth Management Technology", "Aladdin", "Engineering Leadership", "Cloud Strategy", "AI Adoption", "Agentic AI", "Model Context Protocol", "Snowflake", "Software Architecture"],
         "sameAs": [{% for link in site.social.links %}"{{ link }}"{% unless forloop.last %}, {% endunless %}{% endfor %}]
     }
     </script>
@@ -41,7 +42,8 @@
         "url": "https://paywise.vikramkumar.org",
         "applicationCategory": "FinanceApplication",
         "operatingSystem": "Web",
-        "description": "Recommends the best credit card from your wallet for each purchase in India, with live bank and dine-out offers. Also available inside Claude through an MCP server, with interactive result cards via MCP Apps.",
+        "description": "Recommends the best credit card from your wallet for each purchase in India, with live bank and dine-out offers, and shows which of your cards get you into airport lounges for free. Also available inside Claude through an MCP server, with interactive result cards via MCP Apps.",
+        "featureList": ["Best credit card for each purchase", "Live bank offers", "Dine-out deals from Swiggy Dineout, EazyDiner and District", "Airport lounge access by card, with spend conditions and visits left", "MCP server for Claude with MCP Apps cards"],
         "author": { "@type": "Person", "name": "{{ site.author }}", "url": "{{ site.url }}/" },
         "sameAs": ["https://github.com/coolviki/paywise"]
     }
